@@ -127,8 +127,8 @@ The current default datasource in [application.properties](./src/main/resources/
 
 ```properties
 spring.datasource.url=jdbc:mysql://localhost:3306/project_database?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true&useInformationSchema=true
-spring.datasource.username=root
-spring.datasource.password=root123
+spring.datasource.username=Your Username
+spring.datasource.password=Your Password
 ```
 
 Update these values before running if your local MySQL setup is different.
